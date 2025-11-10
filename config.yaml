@@ -1,0 +1,13 @@
+app:
+  name: "Model Registry"
+  version: "0.1.0"
+  description: "Production ML Model Registry API"
+  
+storage:
+  type: "local"  # Will use local JSON file for now
+  path: "./data/models.json"  # Where to store model metadata
+
+server:
+  host: "0.0.0.0"  # Listen on all network interfaces
+  port: 8000
+  log_level: "info"  # Options: debug, info, warning, error
